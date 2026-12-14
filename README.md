@@ -1,6 +1,6 @@
 # LiteLLM
 
-A [Mirador](https://github.com/sodre90/mirador) plugin for profiles whose agent talks to a [LiteLLM](https://github.com/BerriAI/litellm) proxy. It shows what you spent through the proxy in the statusline, puts the conversation's own spend in place of the agent's estimate, and has a window of its own with the proxy's figures.
+A [Mirador](https://github.com/getmirador/mirador) plugin for profiles whose agent talks to a [LiteLLM](https://github.com/BerriAI/litellm) proxy. It shows what you spent through the proxy in the statusline, puts the conversation's own spend in place of the agent's estimate, and has a window of its own with the proxy's figures.
 
 ![The statusline with today's, this week's, this month's and the conversation's spend](screenshots/statusline-light.png)
 
